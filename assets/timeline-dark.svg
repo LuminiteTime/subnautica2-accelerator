@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" role="img" aria-label="GPU work over 100 ms: stock is busy with rendered frames, smooth adds short generated frames, quiet rests 9 ms after each pair"><rect width="760" height="210" rx="8" fill="#191919"/>
+<rect x="80" y="16" width="12" height="12" rx="3" fill="#338ced"/><text x="98" y="27" fill="#f0f0f0">rendered frame</text><rect x="210" y="16" width="12" height="12" rx="3" fill="#e76624"/><text x="228" y="27" fill="#f0f0f0">generated frame</text><text x="348" y="27" fill="#a8a8a8">empty: the GPU rests</text>
+<path d="M80 42v132" stroke="#3d3d3d"/><text x="80" y="192" fill="#a8a8a8" text-anchor="middle">0</text>
+<path d="M178 42v132" stroke="#3d3d3d"/><text x="178" y="192" fill="#a8a8a8" text-anchor="middle">20</text>
+<path d="M276 42v132" stroke="#3d3d3d"/><text x="276" y="192" fill="#a8a8a8" text-anchor="middle">40</text>
+<path d="M374 42v132" stroke="#3d3d3d"/><text x="374" y="192" fill="#a8a8a8" text-anchor="middle">60</text>
+<path d="M472 42v132" stroke="#3d3d3d"/><text x="472" y="192" fill="#a8a8a8" text-anchor="middle">80</text>
+<path d="M570 42v132" stroke="#3d3d3d"/><text x="570" y="192" fill="#a8a8a8" text-anchor="middle">100 ms</text>
+<text x="68" y="66" fill="#f0f0f0" font-weight="600" text-anchor="end">stock</text><text x="582" y="66" fill="#f0f0f0">47 rendered, 47 shown</text>
+<rect x="81.0" y="50" width="97.0" height="22" rx="3" fill="#338ced"/>
+<rect x="185.4" y="50" width="97.0" height="22" rx="3" fill="#338ced"/>
+<rect x="289.7" y="50" width="97.0" height="22" rx="3" fill="#338ced"/>
+<rect x="394.1" y="50" width="97.0" height="22" rx="3" fill="#338ced"/>
+<rect x="498.5" y="50" width="70.5" height="22" rx="3" fill="#338ced"/>
+<text x="68" y="108" fill="#f0f0f0" font-weight="600" text-anchor="end">smooth</text><text x="582" y="108" fill="#f0f0f0">42 rendered, 83 shown</text>
+<rect x="81.0" y="92" width="100.9" height="22" rx="3" fill="#338ced"/>
+<rect x="183.9" y="92" width="10.7" height="22" rx="3" fill="#e76624"/>
+<rect x="198.6" y="92" width="100.9" height="22" rx="3" fill="#338ced"/>
+<rect x="301.5" y="92" width="10.7" height="22" rx="3" fill="#e76624"/>
+<rect x="316.2" y="92" width="100.9" height="22" rx="3" fill="#338ced"/>
+<rect x="419.1" y="92" width="10.7" height="22" rx="3" fill="#e76624"/>
+<rect x="433.8" y="92" width="100.9" height="22" rx="3" fill="#338ced"/>
+<rect x="536.7" y="92" width="10.7" height="22" rx="3" fill="#e76624"/>
+<rect x="551.4" y="92" width="17.6" height="22" rx="3" fill="#338ced"/>
+<text x="68" y="150" fill="#f0f0f0" font-weight="600" text-anchor="end">quiet</text><text x="582" y="150" fill="#f0f0f0">30 rendered, 60 shown</text>
+<rect x="81.0" y="134" width="103.8" height="22" rx="3" fill="#338ced"/>
+<rect x="186.8" y="134" width="10.7" height="22" rx="3" fill="#e76624"/>
+<rect x="244.2" y="134" width="103.8" height="22" rx="3" fill="#338ced"/>
+<rect x="350.0" y="134" width="10.7" height="22" rx="3" fill="#e76624"/>
+<rect x="407.3" y="134" width="103.8" height="22" rx="3" fill="#338ced"/>
+<rect x="513.2" y="134" width="10.7" height="22" rx="3" fill="#e76624"/>
+</svg>

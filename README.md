@@ -70,17 +70,16 @@ flowchart LR
 
 **1. The game gets an "NVIDIA" GPU.** CrossOver runs the game through Apple's D3DMetal, which can answer DLSS calls with MetalFX, but the switch is off by default. With `D3DM_ENABLE_METALFX=1` the game sees an NVIDIA card and offers DLSS and frame generation. Nothing from NVIDIA runs: Apple's scaler and interpolator do the work.
 
-**2. Upscaling is the entry ticket, not the gain.** The game renders 58% of each side and MetalFX rebuilds the full picture from several past frames. Against stock this is not faster, because stock already lowers its resolution on the fly (50–75% of each side). And most of the frame here does not depend on resolution: shadow maps, Lumen lighting and fog volumes cost the same at any size. In a separate test half the pixels saved only 4.5 of 23 ms.
+**2. Upscaling is the entry ticket, not the gain.** The game renders 58% of each side and MetalFX rebuilds the full picture from several past frames. Against stock this is not faster, because stock already lowers its resolution on the fly (50–75% of each side). And most of the frame here does not depend on resolution: shadow maps, the Lumen scene and geometry culling cost the same at any size. In a separate test half the pixels saved only 4.5 of 23 ms.
 
 **3. Frame generation is the gain.** The interpolator builds an in-between frame from two finished ones and their motion vectors. That frame skips shadows, Lumen, Nanite, and all the CPU work of the game, which runs through Rosetta. It costs about 2–3 ms of GPU time instead of 21.
 
 **4. The limit turns speed into less heat.** At 30 rendered frames the GPU works 24 ms of every 33 and rests for the remainder.
 
-```
-stock    ███████ 21 ms ███████│███████ 21 ms ███████│          47 rendered → 47 shown
-smooth   ████████ 24 ms ████████│████████ 24 ms ████████│      42 rendered → 83 shown
-quiet    ████████ 24 ms ████████░░░ rest 9 ms ░░░│             30 rendered → 60 shown
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+  <img src="assets/timeline-light.svg" alt="GPU work over 100 ms. Stock: rendered frames back to back. Smooth: each rendered frame is followed by a short generated one. Quiet: the same, then 9 ms of rest.">
+</picture>
 
 **5. Five effects are cheaper than on High.** Together they save 1.7 ms per frame.
 
