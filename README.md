@@ -63,9 +63,8 @@ Then start the game as usual. You can also double-click `accelerator.command` in
 flowchart LR
   G["Subnautica 2<br>Unreal Engine 5.7, D3D12"] -->|"30–42 frames/s<br>877×570"| D["D3DMetal<br>D3D12 → Metal"]
   D -->|DLSS calls| U["MetalFX<br>temporal upscaler"]
-  U -->|1512×982| I["MetalFX<br>frame interpolator"]
+  U -->|1512×982| I["MetalFX<br>frame interpolator<br>60–83 frames/s on screen"]
   D -->|DLSS-G calls| I
-  I -->|"60–83 frames/s"| S[Screen]
 ```
 
 **1. The game gets an "NVIDIA" GPU.** CrossOver runs the game through Apple's D3DMetal, which can answer DLSS calls with MetalFX, but the switch is off by default. With `D3DM_ENABLE_METALFX=1` the game sees an NVIDIA card and offers DLSS and frame generation. Nothing from NVIDIA runs: Apple's scaler and interpolator do the work.
