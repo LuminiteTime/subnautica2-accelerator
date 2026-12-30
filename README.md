@@ -60,10 +60,10 @@ Then start the game as usual. You can also double-click `accelerator.command` in
 ## How it works
 
 ```mermaid
-flowchart LR
-  G["Subnautica 2<br>Unreal Engine 5.7, D3D12"] -->|"30–42 frames/s<br>877×570"| D["D3DMetal<br>D3D12 → Metal"]
-  D -->|DLSS calls| U["MetalFX<br>temporal upscaler"]
-  U -->|1512×982| I["MetalFX<br>frame interpolator<br>60–83 frames/s on screen"]
+flowchart TB
+  G["Subnautica 2, Unreal Engine 5.7, D3D12"] -->|"30–42 frames/s, 877×570"| D["D3DMetal, D3D12 → Metal"]
+  D -->|DLSS calls| U["MetalFX temporal upscaler"]
+  U -->|1512×982| I["MetalFX frame interpolator<br>60–83 frames/s on screen"]
   D -->|DLSS-G calls| I
 ```
 
