@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 236" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" role="img" aria-label="FPS shown and chip power for four configurations"><rect width="760" height="236" rx="8" fill="#ffffff"/>
+<text x="150" y="32" fill="#1f2328" font-weight="600">FPS shown (more is better)</text>
+<path d="M150 52h131.7a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H150z" fill="#257de0"/>
+<text x="293.7" y="68" fill="#1f2328" font-weight="600">59</text>
+<path d="M150 94h104.1a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H150z" fill="#257de0"/>
+<text x="266.1" y="110" fill="#1f2328" font-weight="600">47</text>
+<path d="M150 136h186.9a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H150z" fill="#257de0"/>
+<text x="348.9" y="152" fill="#1f2328" font-weight="600">83</text>
+<path d="M150 178h134.0a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H150z" fill="#257de0"/>
+<text x="296.0" y="194" fill="#1f2328" font-weight="600">60</text>
+<path d="M150 46v160" stroke="#d1d9e0"/>
+<text x="470" y="32" fill="#1f2328" font-weight="600">Chip power, W (less is better)</text>
+<path d="M470 52h181.2a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H470z" fill="#f47230"/>
+<text x="663.1" y="68" fill="#1f2328" font-weight="600">32.2</text>
+<path d="M470 94h167.3a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H470z" fill="#f47230"/>
+<text x="649.4" y="110" fill="#1f2328" font-weight="600">29.8</text>
+<path d="M470 136h167.3a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H470z" fill="#f47230"/>
+<text x="649.4" y="152" fill="#1f2328" font-weight="600">29.8</text>
+<path d="M470 178h123.6a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H470z" fill="#f47230"/>
+<text x="605.6" y="194" fill="#1f2328" font-weight="600">22.2</text>
+<path d="M470 46v160" stroke="#d1d9e0"/>
+<text x="138" y="68" fill="#59636e" text-anchor="end">Medium, stock</text>
+<text x="138" y="110" fill="#59636e" text-anchor="end">High, stock</text>
+<text x="138" y="152" fill="#1f2328" text-anchor="end">High, smooth</text>
+<text x="138" y="194" fill="#1f2328" text-anchor="end">High, quiet</text>
+</svg>
